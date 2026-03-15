@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Marden Disposable",
+    "category": "Disposable",
+    "price": 350,
+    "flavor": "Mango Ice",
+    "puffs": 5000,
+    "nicotine": "5%",
+    "stock": 49,
+    "emoji": "\ud83d\udca8",
+    "badge": "BESTSELLER",
+    "rating": 4.9
+  },
+  {
+    "id": 2,
+    "name": "Barangan Pod Kit",
+    "category": "Pod System",
+    "price": 999,
+    "flavor": "Device Only",
+    "puffs": null,
+    "nicotine": null,
+    "stock": 17,
+    "emoji": "\ud83d\udd0b",
+    "badge": "NEW",
+    "rating": 4.8
+  },
+  {
+    "id": 3,
+    "name": "Frost Series",
+    "category": "Disposable",
+    "price": 380,
+    "flavor": "Blueberry Mint",
+    "puffs": 6000,
+    "nicotine": "3%",
+    "stock": 34,
+    "emoji": "\ud83d\udca8",
+    "badge": null,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Gold Mod Kit",
+    "category": "Mod Kit",
+    "price": 1599,
+    "flavor": "Device Only",
+    "puffs": null,
+    "nicotine": null,
+    "stock": 9,
+    "emoji": "\u26a1",
+    "badge": "HOT",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "name": "Cloud Nine",
+    "category": "Disposable",
+    "price": 360,
+    "flavor": "Watermelon",
+    "puffs": 5000,
+    "nicotine": "5%",
+    "stock": 39,
+    "emoji": "\ud83d\udca8",
+    "badge": null,
+    "rating": 4.5
+  },
+  {
+    "id": 6,
+    "name": "Salt Rush 50",
+    "category": "E-Liquid",
+    "price": 480,
+    "flavor": "Strawberry Kiwi",
+    "puffs": null,
+    "nicotine": "50mg",
+    "stock": 24,
+    "emoji": "\ud83e\uddea",
+    "badge": "SALE",
+    "rating": 4.8
+  }
+]
